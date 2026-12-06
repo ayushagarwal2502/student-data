@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page Title</title>
+<link rel="stylesheet" href="students.css">
+<script src="Stu.js" defer></script>
+</head>
+<body>
+    <div class="heading">
+        Student Portal
+    </div>
+    <div class="propertyBelow">
+    <div class="searchbar">
+        <input type="text" placeholder="Search" id="search" name="search">
+        <button id="btn" onclick="myFunction()">Search</button>
+    </div>
+    <div class="sorting">
+        <button onclick="sortingA()">Sort A->Z </button>
+        <button onclick="sortingZ()">Sort Z->A </button>
+        <button onclick="sortingByMarks()">Sort By Marks</button>
+        <button onclick="sortByPassing()">Sort By Passing</button>
+        <button onclick="sortByClass()">Sort By Class</button>
+        <button onclick="sortByGender()">Sort By Gender</button>
+    </div>
+    <div class="classTable">
+        <table id="studentTable">
+            <thead>
+             <th>ID</th>
+             <th>Name</th>
+             <th>Gender</th>
+             <th>Class</th>
+             <th>Marks</th>
+             <th>Passing</th>
+             <th>Email</th>
+            </thead>
+         <tbody id="tableStart"> 
+          
+         </tbody>
+        </table>
+    </div>
+</div>
+</body>
+</html>

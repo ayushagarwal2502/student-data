@@ -1,0 +1,66 @@
+body {
+ 
+    border: 2px solid black;
+    height: 100%;
+    width: 800px;
+}
+
+.heading {
+    background-color: black;
+     margin-bottom: 0px;
+     color: white;
+     text-align: left;
+     font-weight: 100;
+     padding-top: 10px;
+     padding-bottom: 10px;
+     padding-left: 7px;
+}
+
+.propertyBelow {
+    padding: 10px;
+}
+.searchbar{
+    display: flex;
+    flex-direction: row;
+    padding-bottom: 10px;
+    justify-content: space-between;
+}
+.searchbar input{
+    height: 100%;
+    width: 80%;
+ 
+}
+.searchbar button{
+    width: 10%;
+}
+table, td, th {
+    border: 1px solid;
+  }
+
+  th, td {
+    font-weight: 100;
+    padding: 10px;
+  }
+  
+table {
+   
+    width: 100%;
+    border-collapse: collapse;
+  }
+.classTable { 
+    margin-top: 10px;
+    border: 1px solid black;
+   
+}
+button{
+    background-color: black;
+    color: white;
+  text-align: center;  
+}
+
+.sorting {
+    
+    display: flex;
+    justify-content: space-between;
+   
+}
